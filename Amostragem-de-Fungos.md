@@ -1,12 +1,19 @@
 A amostragem foi realizada pelo impactador de um estágio CF-6 Andersen (Criffer, Brasil). Este amostrador é utilizado para avaliar fungos e microrganismos de 0,6 a 22 µm suspensos no ar ambiente e consiste de um invólucro de placas de Petri através do qual o ar é sugado por uma bomba de vácuo com fluxo constante. Foram usadas placas de Petri esterilizadas e descartáveis de 90 mm de diâmetro interno e 15 mm de altura com Ágar dextrose de batata com adição de cloranfenicol (0,05 g / l) para evitar concentrações de bactérias. 
+
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/Fungos1.png)
   
 Figura 1. Colocação do meio nas placas Petri
 O equipamento é previamente calibrado em um fluxo de 28,3 L / min e posicionado centralmente no ambiente a uma altura padrão de 1,5 m, simulando a zona de respiração humana. As janelas e portas da sala estiveram fechadas ao início da amostragem e mantidas fechadas durante o processo. Foram selecionados três pontos amostrados simultaneamente. Primeiramente montamos o trípode do impactador, conectamos a mangueira da bomba ao prato do equipamento, logo antes e depois de cada amostragem, o prato é removido usando luvas e suportes de placas do aparelho de amostragem e desinfetado com etanol a 75% e verificado a integridade dos filtros para logo colocar as placas no prato, fechar e ligar a bomba durante 5 minutos. As placas de petri foram removidas do impactador, invertidas e imediatamente fechadas e seladas com Parafilm® M, identificadas e guardadas num isopor com e transportadas sob as mesmas condições para análise no CPID (Centro de Pesquisa, Inovação e Desenvolvimento).
- 
+
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/Fungos2.png) 
 Figura 2. Montagem do impactador Andersen
+
 Os pontos escolhidos no laboratório foram os seguintes:
- 
+
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/Fungos4.png) 
+
 Figura 3. Pontos de amostragem
+
 Procedimentos de manuseio de amostras
 A temperatura durante o transporte não deve exceder a temperatura de incubação (25°C). Se necessário, as amostras podem ser resfriadas durante o transporte, mas deve ser feito com cuidado para não congelá-las. As condições de transporte (temperatura, umidade, duração) serão registradas. A amostragem terá anexado um formulário de Cadeia de Custódia antes da data de amostragem.
 Será preenchido um protocolo de amostragem para cada amostra antes (ou logo após) amostragem. O protocolo deve pelo menos indicar:
