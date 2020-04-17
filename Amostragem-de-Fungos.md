@@ -3,6 +3,7 @@ A amostragem foi realizada pelo impactador de um estágio CF-6 Andersen (Criffer
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/fungos1.png)
   
 Figura 1. Colocação do meio nas placas Petri
+
 O equipamento é previamente calibrado em um fluxo de 28,3 L / min e posicionado centralmente no ambiente a uma altura padrão de 1,5 m, simulando a zona de respiração humana. As janelas e portas da sala estiveram fechadas ao início da amostragem e mantidas fechadas durante o processo. Foram selecionados três pontos amostrados simultaneamente. Primeiramente montamos o trípode do impactador, conectamos a mangueira da bomba ao prato do equipamento, logo antes e depois de cada amostragem, o prato é removido usando luvas e suportes de placas do aparelho de amostragem e desinfetado com etanol a 75% e verificado a integridade dos filtros para logo colocar as placas no prato, fechar e ligar a bomba durante 5 minutos. As placas de petri foram removidas do impactador, invertidas e imediatamente fechadas e seladas com Parafilm® M, identificadas e guardadas num isopor com e transportadas sob as mesmas condições para análise no CPID (Centro de Pesquisa, Inovação e Desenvolvimento).
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/fungos2.jpg)
@@ -15,7 +16,7 @@ Os pontos escolhidos no laboratório foram os seguintes:
 
 Figura 3. Pontos de amostragem
 
-Procedimentos de manuseio de amostras
+## Procedimentos de manuseio de amostras
 A temperatura durante o transporte não deve exceder a temperatura de incubação (25°C). Se necessário, as amostras podem ser resfriadas durante o transporte, mas deve ser feito com cuidado para não congelá-las. As condições de transporte (temperatura, umidade, duração) serão registradas. A amostragem terá anexado um formulário de Cadeia de Custódia antes da data de amostragem.
 Será preenchido um protocolo de amostragem para cada amostra antes (ou logo após) amostragem. O protocolo deve pelo menos indicar:
 a) nome da pessoa que colhe a amostra.
@@ -27,7 +28,8 @@ f) atividade na sala durante a amostragem;
 g) número de pessoas no ambiente durante a amostragem;
 h) anomalias ou interferências de circunstâncias específicas que podem ser relevantes para a análise do problema de mofo (por exemplo, percepção de odor, tipo e localização de possíveis fontes adicionais de emissão).
 Após chegar em laboratório, as placas viradas para cima serão deixadas sob observação à temperatura ambiente (25 ± 3 °C). As placas de ágar serão examinadas pela primeira vez após 2 a 3 dias e subsequentemente em intervalos regulares durante pelo menos 7 dias. 
-Contagem das colônias 
+
+## Contagem das colônias 
 Os resultados quantitativos serão calculados em Unidades Formadoras de Colônias (UFC/m3) de acordo com a expressão: 
  
 Onde n é o número de colônias contadas na placa e v é o volume de ar amostrado (m³).
@@ -41,6 +43,7 @@ Figura 4. Processo de preparo para identificação
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/fungos5.png)  
 Figura 5. Identificação
+
 Os resultados obtidos na identificação das culturas puras obtivemos os seguintes gêneros de fungos identificados:
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/fungos_tabela2.png)
  
