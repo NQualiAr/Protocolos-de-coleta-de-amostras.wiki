@@ -14,7 +14,7 @@ O equipamento é composto da seguinte forma:
 1.2.2. Posicionar o MiniVol sobre o suporte e fixar girando a válvula “sampler mount thumbsrew”, vide figura 2;
 1.2.3. Adicionar o seletor desejado na parte superior do Minivol (“inlet tube compression fitting”, vide figura 2).
 
-
+![Montagem Minivol](https://www.dropbox.com/s/r78w50wjd87j199/Minivol1.png?dl=0)
 Figura 1. MiniVols pronto para coleta de MP (fonte: Manual do equipamento).
 
 # 2. Modo de operação.
