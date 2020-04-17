@@ -10,9 +10,9 @@ O equipamento é composto da seguinte forma:
 - Acessórios para fixação do aparelho em postes, pilastras, etc.
 
 # 1.2. Montagem
-## 1.2.1. Fixar o suporte do MiniVol no local desejado, com auxílio de abraçadeiras;
-## 1.2.2. Posicionar o MiniVol sobre o suporte e fixar girando a válvula “sampler mount thumbsrew”, vide figura 2;
-## 1.2.3. Adicionar o seletor desejado na parte superior do Minivol (“inlet tube compression fitting”, vide figura 2).
+1.2.1. Fixar o suporte do MiniVol no local desejado, com auxílio de abraçadeiras;
+1.2.2. Posicionar o MiniVol sobre o suporte e fixar girando a válvula “sampler mount thumbsrew”, vide figura 2;
+1.2.3. Adicionar o seletor desejado na parte superior do Minivol (“inlet tube compression fitting”, vide figura 2).
 
 
 Figura 1. MiniVols pronto para coleta de MP (fonte: Manual do equipamento).
@@ -35,23 +35,27 @@ Figura 3. Montagem do impactador de MP10.
 MP2,5 -  Usa-se um impactor de MP2,5 no conjunto do porta-filtro e também um impactor MP10 (consultar a Figura 4). Ressaltando que lubrificação e limpeza do disco alvo do impactor deve ser realizada inicialmente e após cada utilização para amostragem. Consulte secção 4, limpeza dos impactadores.
  
 Figura 4. Montagem do impactador de MP2,5.
-3. Preparo dos cassetes
+
+3. Preparo dos casse# tes
 O cassete é onde o filtro é colocado para ser amostrado no conjunto de impactadores selecionados. Para ser aberto utiliza-se o separador de cassete como auxiliador, figura 5.
  
 Figura 5. Utilização do separador de cassete.
-4. Lubrificação e limpeza dos impactores.
-4.1. Lavagem
+
+# 4. Lubrificação e limpeza dos impactores.
+## 4.1. Lavagem
 Todas as peças devem ser lavadas com EXTRAN a 3%.
-4.2. Lubrificação
+## 4.2. Lubrificação
 Após a lavagem e as peças estarem secas, a lubrificação do seletor do impactor selecionado deve ser realizada, para facilitar o entendimento, vide figura 6, com a sequência de imagens da lubrificação.
    
 Figura 6. Sequência de imagens da lubrificação do impactador.
-5. Cuidados gerais.
+
+# 5. Cuidados gerais.
 5.1. Sempre se certificar de que o equipamento está bem fixado da superfície desejada;
 5.2. Conferir o fluxo desejado antes do início da coleta, pois no transporte pode haver alteração no equipamento.
 5.3. calibrar o fluxo constantemente antes da utilização. Para isso, o laboratório tem disponível um medidor de fluxo Gillibrator 3, que trabalha com fluxos de 1 a 30 L/min.
 5.4. Caso o equipamento seja exposto ao ambiente externo, certificar-se que está bem fechado e que a fonte de energia esteja isolada para que não seja molhada em caso de chuvas.
-6. Referências
+
+# 6. Referências
 Manual de operação do MiniVol TAS, Airmetrics.
 
 
