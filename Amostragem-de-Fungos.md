@@ -1,4 +1,3 @@
-# Amostragem de Fungos no NQUALIAR-UFES 
 A amostragem foi realizada pelo impactador de um estágio CF-6 Andersen (Criffer, Brasil). Este amostrador é utilizado para avaliar fungos e microrganismos de 0,6 a 22 µm suspensos no ar ambiente e consiste de um invólucro de placas de Petri através do qual o ar é sugado por uma bomba de vácuo com fluxo constante. Foram usadas placas de Petri esterilizadas e descartáveis de 90 mm de diâmetro interno e 15 mm de altura com Ágar dextrose de batata com adição de cloranfenicol (0,05 g / l) para evitar concentrações de bactérias. 
   
 Figura 1. Colocação do meio nas placas Petri
