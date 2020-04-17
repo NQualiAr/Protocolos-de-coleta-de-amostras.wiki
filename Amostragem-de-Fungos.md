@@ -33,6 +33,7 @@ Os resultados quantitativos serão calculados em Unidades Formadoras de Colônia
 Onde n é o número de colônias contadas na placa e v é o volume de ar amostrado (m³).
 As placas foram contadas depois do segundo dia da amostragem e durante os cinco dias seguintes obtendo os resultados que se mostram a continuação:
 
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/fungos_tabela1.png)
  
 Para realizar a identificação dos fungos a partir do terceiro dia fizemos um isolamento das colônias com características diferentes com a finalidade de obter culturas puras para uma melhor identificação, o processo consiste em pegar uma pequena quantidade do fungo da placa principal e colocar ele numa placa nova com meio de cultura Ágar dextrose de batata com adição de cloranfenicol (0,05 g / l), tudo o processo é feito cuidadosamente sempre numa Câmara de Fluxo Laminar tomando em contas todas as medidas de seguridade para evitar contaminação das placas principalmente pela esporulação dos fungos. Depois de ao menos 5 dias as culturas puras na sua maioria estão prontas para sua identificação, para levar ao microscópio ópticos os fungos é preciso realizar placas de identificação para cada um dos fungos isolados,  o processo consiste em pegar um fragmento minúsculo da colônia fúngica, colocar numa lâmina para microscópio com uma gota de agua e coberta com uma lamínula para levar para sua observação e posterior identificação de acordo com suas características físicas. 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/fungos4.png)   
@@ -41,5 +42,6 @@ Figura 4. Processo de preparo para identificação
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/fungos5.png)  
 Figura 5. Identificação
 Os resultados obtidos na identificação das culturas puras obtivemos os seguintes gêneros de fungos identificados:
-
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/fungos_tabela2.png)
+ 
 
