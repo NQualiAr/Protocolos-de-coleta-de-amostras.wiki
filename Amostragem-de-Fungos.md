@@ -44,6 +44,7 @@ Para realizar a identificação dos fungos a partir do terceiro dia fizemos um i
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/fungos4.png)   
 Figura 4. Processo de preparo para identificação
 
+
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/fungos5.png)  
 Figura 5. Identificação
 
