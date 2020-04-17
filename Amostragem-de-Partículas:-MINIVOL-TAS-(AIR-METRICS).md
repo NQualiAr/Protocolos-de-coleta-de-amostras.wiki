@@ -15,6 +15,7 @@ O equipamento é composto da seguinte forma:
 1.2.3. Adicionar o seletor desejado na parte superior do Minivol (“inlet tube compression fitting”, vide figura 2).
 
 ![Montagem Minivol](https://www.dropbox.com/s/r78w50wjd87j199/Minivol1.png?dl=0)
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/resize/imagem/estacao-300x252.png)
 Figura 1. MiniVols pronto para coleta de MP (fonte: Manual do equipamento).
 
 # 2. Modo de operação.
