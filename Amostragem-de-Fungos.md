@@ -45,6 +45,7 @@ Figura 4. Processo de preparo para identificação
 Figura 5. Identificação
 
 Os resultados obtidos na identificação das culturas puras obtivemos os seguintes gêneros de fungos identificados:
+
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/fungos_tabela2.png)
  
 
