@@ -1,0 +1,87 @@
+# 1. Considerações gerais
+
+O ARA N-FRM serve para monitoramento do material particulado (MP) de 2,5 m e 10 m, em um fluxo máximo de 16,7 litros por minuto, utilizando filtros de 47mm de diâmetro de diversas composições, como PTFE, quartzo, celulose, entre outras, dependendo da finalidade do estudo.
+ 
+Figura 1. Ara N-FRM montado pronto para coleta de material particulado.
+
+# 2. Componentes 
+
+- AparelhoN-FRM;
+- PM 10 “inlet” (entrada do MP 10);
+- Ciclone MP2.5
+- Suporte de filtro;
+- Tripé;
+- pen drive com manual do equipamento;
+- Abraçadeiras; 
+- Suportes para fixação;
+- Baterias;
+- Fonte alimentadora 110V;
+- Carregador de baterias.
+
+# 3. Seleção e montagem do impactador
+A montagem dos impactadores de acordo com o desejado na sua amostragem é realizada de forma simples rosqueando as peças ou encaixando-as de acordo com o demonstrado na figura 2.
+ 
+Figura 2. Configurações do impactador para coleta de MP2.5, MP10 e Partículas totais (TSP), respectivamente.
+
+# 3. Preparo dos cassetes
+O cassete é onde o filtro é colocado para ser amostrado no conjunto de impactadores selecionados. Para ser aberto utiliza-se o separador de cassete como auxiliador, figura 3.
+ 
+Figura 3. Utilização do separador de cassete.
+
+# 4. Procedimento de montagem 
+
+- Armar o tripé; 
+- Fixar o suporte com auxílio das abraçadeiras;
+- Abrir o aparelho N-FRM, e afrouxar o parafuso de fixação, vide figura 4.
+- Fixar a base do aparelho no suporte anteriormente montado, com auxílio da chave L, que se encontra no suporte da bateria, vide figura 4;
+ 
+Figura 4. Demonstrativo de como fixar a base do aparelho no suporte.
+
+- Inserir a configuração de coleta desejada, pré-montada no item 2, na parte superior do aparelho (MP10 ou MP2.5);
+- Inserir o filtro de coleta no suporte de filtro (PTFE, quartzo, celulose, entre outros) dependendo da finalidade do estudo;
+- Ligar a fonte de alimentação em 110V e também no aparelho;
+
+# 4. Procedimento de operação
+ 
+Figura 5. Imagem frontal do aparelho ARA N-FRM. 
+
+- Ligar o aparelho no botão ON/OFF, nota-se que a tela de LCD se ascenderá; 
+- Através do botão seletor (Selector Knob), vide figura 5, e verá o modo de operação do aparelho (ON, OFF, Remote, Sector e Program), figura 6; 
+ 
+Figura 6. Tela LCD do aparelho ARA N-FRM. 
+
+- Selecione o modo ON para liga-lo;
+- Também é possível ajustar o fluxo de ar succionado entre outras funções.
+- No visor também é possível observar o fluxo admitido, temperatura e pressão barométrica;
+
+# 5. Cuidados e orientações no uso do equipamento
+- Certificar-se que o equipamento foi bem fixado no suporte;
+- Certificar-se que foi bem lacrado após início da coleta;
+- Caso necessite da utilização da fonte de alimentação, certificar-se de utilizar 110V e que a mesma esteja protegida de chuvas;
+- Conferir a carga da bateria, salientando que é mais confiável a utilização da fonte de alimentação, já que a bateria auxilia em coletas menores que 24h;
+- Certificar-se que o equipamento se encontra calibrado.
+
+# 6. Limpeza do equipamento
+
+- Para limpeza do aparelho, somente um pano úmido com detergente;
+- Os impactadores são desmontados e utiliza-se uma solução de extran 3%;
+- As peças são secas em temperaturas ambientes;
+- Sempre é necessária a limpeza entre campanhas de amostragem.
+
+# 7. Carregamento da bateria
+
+- A bateria do aparelho é removida, como demonstrado na figura 7. 
+ 
+Figura 7. Forma de remoção da bateria para recarga.
+
+- Na própria bateria há um botão no qual é possível conferir a carga da bateria no presente momento, vide figura 8, os diferentes níveis de carga.
+ 
+Figura 8. Níveis de carga da bateria.
+
+- As baterias são carregas conforme demonstrado na figura 9.
+ 
+Figura 9. Carregador das baterias.
+
+# 8. Referências
+
+Manual do equipamento.
