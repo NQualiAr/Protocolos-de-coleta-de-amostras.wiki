@@ -13,7 +13,9 @@
 3.1. Verificação inicial
 - Verificar se a tampa gradeada tem obstrução
 Sempre limpar e conferir a tampa da entrada de ar (não tem parafusos, somente rosquear), vide figura 1.
-![](/imagem/OSIRIS1.png) 
+
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/osiris1.jpg)
+ 
 Figura 1. Verificação da entrada de ar.
 
 3.2. Troca do filtro
@@ -43,7 +45,9 @@ Figura 1. Verificação da entrada de ar.
 - Pressione EDIT/ENTER para confirmar a calibração (somente quando chegar em 0,6).
 
 4. Conhecendo o aparelho
-![](/imagem/OSIRIS2.png) 
+
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/osiris2.jpg)
+
 Figura 2. Imagem frontal do equipamento.
 Conforme apresentado na figura 1, cada componente serve para a seguinte função:
 
@@ -97,5 +101,7 @@ Clicar no símbolo Excel, vai abrir uma página, digite o nome do arquivo (EX: T
 - Verificar se o arquivo foi salvo em C:\AirQ32\Reporter\Excel;
 - Voltar na Tela “Comms” e clicar em “Remove” para desconectar o instrumento do software;
 - Utilizar o dado conforme necessidade.
-![](/imagem/OSIRIS3.png) 
+
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/osiris3.jpg)
+
 Figura 3. Imagem ilustrativa do programa AirQ 1.2.30.
