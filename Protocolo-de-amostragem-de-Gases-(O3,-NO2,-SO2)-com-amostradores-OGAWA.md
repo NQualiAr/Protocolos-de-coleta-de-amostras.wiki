@@ -7,6 +7,8 @@
 - Corpo cilíndrico do amostrador;
 - Suporte para exposição clipe jacaré (semelhante a um pingente).
  
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ogawa1.jpg)
+
 Figura 1: Componentes do amostrador passivo Ogawa®. (1) Tampão Final; (2) Tela de aço inoxidável; (3) Pastilha – Filtro pré-revestido; (4) Anel de retenção; (5) Tampão interno da pastilha e (6) Corpo cilíndrico do amostrador. Fonte: OGAWA (2019).
 
 # 2. Montagem do amostrador
@@ -18,6 +20,8 @@ Figura 1: Componentes do amostrador passivo Ogawa®. (1) Tampão Final; (2) Tela
 
 - Colocar duas etiquetas de identificação por amostra. Para cada amostrador será utilizado dois filtros pré-revestidos, caso seja o gás Ozônio serão dois filtros idênticos, já caso queira analisar SO2 e NO2, pode-se usar um de cada lado.
  
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ogawa2.jpg)
+
 Figura 2: Processos de montagem do amostrador passivo de Ogawa®. Fonte: OGAWA (2019).
 
 # 3. Exposição do amostrador
