@@ -19,6 +19,8 @@
 - Posicionar a placa de petri com meio de cultura dentro do impactador;
 - Ligar o impactador por 5 min;
 - Após desliga-lo, limpar novamente com álcool 70% (V/V).
+
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/coletafungos1.jpg)
  
 Figura 1. Montagem do impactador Andersen
 
