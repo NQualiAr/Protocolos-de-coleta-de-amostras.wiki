@@ -6,7 +6,7 @@
 - mangueira de silicone;
 - Case para transporte.
 
-#2. Procedimento de montagem e uso
+# 2. Procedimento de montagem e uso
 
 - Retirar os componentes do case;
 - Armar o tripé e certificar-se que está nivelado;
