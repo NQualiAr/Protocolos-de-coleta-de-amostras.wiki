@@ -2,7 +2,7 @@
 
 O ARA N-FRM serve para monitoramento do material particulado (MP) de 2,5 m e 10 m, em um fluxo máximo de 16,7 litros por minuto, utilizando filtros de 47mm de diâmetro de diversas composições, como PTFE, quartzo, celulose, entre outras, dependendo da finalidade do estudo.
 
-![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ARA1.jpg)
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/OSIRIS1.jpg)
  
 Figura 1. Ara N-FRM montado pronto para coleta de material particulado.
 
