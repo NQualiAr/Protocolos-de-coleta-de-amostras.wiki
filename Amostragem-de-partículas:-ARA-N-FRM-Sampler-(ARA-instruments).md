@@ -1,10 +1,10 @@
 # 1. Considerações gerais
 
-O ARA N-FRM serve para monitoramento do material particulado (MP) de 2,5 m e 10 m, em um fluxo máximo de 16,7 litros por minuto, utilizando filtros de 47mm de diâmetro de diversas composições, como PTFE, quartzo, celulose, entre outras, dependendo da finalidade do estudo.
+O ARA N-FRM serve para monitoramento do material particulado (MP) de 2,5 e 10 micrometros, em um fluxo máximo de 16,7 litros por minuto, utilizando filtros de 47mm de diâmetro de diversas composições, como PTFE, quartzo, celulose, entre outras, dependendo da finalidade do estudo.
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ara1.jpg)
  
-Figura 1. Ara N-FRM montado pronto para coleta de material particulado.
+**Figura 1.** Ara N-FRM montado pronto para coleta de material particulado.
 
 # 2. Componentes 
 
@@ -25,14 +25,14 @@ A montagem dos impactadores de acordo com o desejado na sua amostragem é realiz
  
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ara2.jpg)
 
-Figura 2. Configurações do impactador para coleta de MP2.5, MP10 e Partículas totais (TSP), respectivamente.
+**Figura 2.** Configurações do impactador para coleta de MP2.5, MP10 e Partículas totais (TSP), respectivamente.
 
 # 3. Preparo dos cassetes
 O cassete é onde o filtro é colocado para ser amostrado no conjunto de impactadores selecionados. Para ser aberto utiliza-se o separador de cassete como auxiliador, figura 3.
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ara3.jpg) 
 
-Figura 3. Utilização do separador de cassete.
+**Figura 3.** Utilização do separador de cassete.
 
 # 4. Procedimento de montagem 
 
@@ -43,7 +43,7 @@ Figura 3. Utilização do separador de cassete.
  
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ara4.jpg)
 
-Figura 4. Demonstrativo de como fixar a base do aparelho no suporte.
+**Figura 4.** Demonstrativo de como fixar a base do aparelho no suporte.
 
 - Inserir a configuração de coleta desejada, pré-montada no item 2, na parte superior do aparelho (MP10 ou MP2.5);
 - Inserir o filtro de coleta no suporte de filtro (PTFE, quartzo, celulose, entre outros) dependendo da finalidade do estudo;
@@ -53,14 +53,14 @@ Figura 4. Demonstrativo de como fixar a base do aparelho no suporte.
  
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ara5.jpg)
 
-Figura 5. Imagem frontal do aparelho ARA N-FRM. 
+**Figura 5.** Imagem frontal do aparelho ARA N-FRM. 
 
 - Ligar o aparelho no botão ON/OFF, nota-se que a tela de LCD se ascenderá; 
 - Através do botão seletor (Selector Knob), vide figura 5, e verá o modo de operação do aparelho (ON, OFF, Remote, Sector e Program), figura 6; 
  
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ara6.jpg)
 
-Figura 6. Tela LCD do aparelho ARA N-FRM. 
+**Figura 6.** Tela LCD do aparelho ARA N-FRM. 
 
 - Selecione o modo ON para liga-lo;
 - Também é possível ajustar o fluxo de ar succionado entre outras funções.
@@ -87,19 +87,19 @@ Figura 6. Tela LCD do aparelho ARA N-FRM.
  
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ara7.jpg)
 
-Figura 7. Forma de remoção da bateria para recarga.
+**Figura 7.** Forma de remoção da bateria para recarga.
 
 - Na própria bateria há um botão no qual é possível conferir a carga da bateria no presente momento, vide figura 8, os diferentes níveis de carga.
  
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ara8.jpg)
 
-Figura 8. Níveis de carga da bateria.
+**Figura 8.** Níveis de carga da bateria.
 
 - As baterias são carregas conforme demonstrado na figura 9.
  
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ara9.jpg)
 
-Figura 9. Carregador das baterias.
+**Figura 9.** Carregador das baterias.
 
 # 8. Referências
 
