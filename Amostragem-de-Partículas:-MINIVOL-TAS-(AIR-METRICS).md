@@ -1,5 +1,5 @@
 # 1. Considerações gerais 
-O MiniVol serve para monitoramento do material particulado (MP) de 2,5 m e 10 m, em um fluxo máximo de 5 litros por minuto, utilizando filtros de 47mm de diâmetro de diversas composições, como PTFE, quartzo, celulose, entre outras, dependendo da finalidade do estudo.
+O MiniVol serve para monitoramento do material particulado (MP) de 2,5 e 10 micrometros, em um fluxo máximo de 5 litros por minuto, utilizando filtros de 47mm de diâmetro de diversas composições, como PTFE, quartzo, celulose, entre outras, dependendo da finalidade do estudo.
 
 # 1.1. Componentes
 O equipamento é composto da seguinte forma: 
@@ -16,7 +16,7 @@ O equipamento é composto da seguinte forma:
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/minivol1.png)
 
-Figura 1. MiniVols pronto para coleta de MP (fonte: Manual do equipamento).
+**Figura 1.** MiniVols pronto para coleta de MP (fonte: Manual do equipamento).
 
 # 2. Modo de operação.
 ## 2.1. Ajuste dos parâmetros.
@@ -24,7 +24,7 @@ Para operação no laboratório NQualiar, normalmente utiliza-se o fluxo em 5 L/
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/minivol2.png)
 
-Figura 2. Layout do amostrador MiniVol.
+**Figura 2. **Layout do amostrador MiniVol.
 
 O tempo de coleta normalmente das análises é de 48 horas, e pode ser confirmado se realmente houve a coleta durante esse tempo, inspecionando o “elapsed time totalizer”, o qual marca o número de horas que a bomba funcionou, sendo assim através de uma subtração simples do número antes da coleta com o número posterior a coleta, tem-se o tempo de funcionamento.
 Vale ressaltar que o controle automático para programar que o equipamento desligue após as horas desejadas de coleta está falho, não sendo confiável, logo preferível sempre utilizar a opção manual, selecionando sempre ON e OFF para operação.
@@ -34,20 +34,20 @@ MP10 – Usa-se um impactador de MP10 no conjunto do porta-filtro ( consultar fi
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/minivol3.png)
 
-Figura 3. Montagem do impactador de MP10.
+**Figura 3.** Montagem do impactador de MP10.
 
 MP2,5 -  Usa-se um impactor de MP2,5 no conjunto do porta-filtro e também um impactor MP10 (consultar a Figura 4). Ressaltando que lubrificação e limpeza do disco alvo do impactor deve ser realizada inicialmente e após cada utilização para amostragem. Consulte secção 4, limpeza dos impactadores.
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/minivol4.png)
  
-Figura 4. Montagem do impactador de MP2,5.
+**Figura 4.** Montagem do impactador de MP2,5.
 
 3. Preparo dos casse# tes
 O cassete é onde o filtro é colocado para ser amostrado no conjunto de impactadores selecionados. Para ser aberto utiliza-se o separador de cassete como auxiliador, figura 5.
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/minivol5.png) 
 
-Figura 5. Utilização do separador de cassete.
+**Figura 5.** Utilização do separador de cassete.
 
 # 4. Lubrificação e limpeza dos impactores.
 ## 4.1. Lavagem
@@ -57,7 +57,7 @@ Após a lavagem e as peças estarem secas, a lubrificação do seletor do impact
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/minivol6.png)   
 
-Figura 6. Sequência de imagens da lubrificação do impactador.
+**Figura 6.** Sequência de imagens da lubrificação do impactador.
 
 # 5. Cuidados gerais.
 5.1. Sempre se certificar de que o equipamento está bem fixado da superfície desejada;
