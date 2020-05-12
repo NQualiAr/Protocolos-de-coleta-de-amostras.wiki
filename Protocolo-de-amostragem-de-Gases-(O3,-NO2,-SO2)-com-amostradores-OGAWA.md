@@ -47,6 +47,12 @@
 
 - Para resultados mais precisos utilizar temperatura e umidade média durante tempo de exposição e registrar caso ocorra alterações significativas.
 
+- Para uma melhor compreensão dos resultados e singularidades que possam aparecer após análise dos filtros, faz-se necessária a utilização de questionários para acompanhamento do indivíduo portador do amostrador, bem como do ambiente onde ele se encontra. Para isso deve ser preenchido os seguintes questionários que encontram-se nos links abaixo:
+
+https://drive.google.com/file/d/13qMgy2pd1QA2mP0t515h0cPBwvtWwHq7/view?usp=sharing
+
+https://drive.google.com/file/d/1xZNMOy39V2JgqfFJC9sW15wQ68SwFuOW/view?usp=sharing 
+
 # 5. Cuidados gerais com o amostrador
 
 # 5.1. Na montagem
