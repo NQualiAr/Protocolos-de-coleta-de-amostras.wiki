@@ -1,15 +1,16 @@
-# 1. Componente do amostrador Ogawa
+# 1. Componentes do amostrador Ogawa
 - Tampão final;
 - Tela de aço inoxidável;
 - Pastilha – filtro pré-revestido;
 - Anel de retenção;
 - Tampão interno da pastilha;
 - Corpo cilíndrico do amostrador;
-- Suporte para exposição clipe jacaré (semelhante a um pingente).
+- Suporte para exposição clipe jacaré (semelhante a um pingente),
+- Cordão de pano.
  
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ogawa1.jpg)
 
-Figura 1: Componentes do amostrador passivo Ogawa®. (1) Tampão Final; (2) Tela de aço inoxidável; (3) Pastilha – Filtro pré-revestido; (4) Anel de retenção; (5) Tampão interno da pastilha e (6) Corpo cilíndrico do amostrador. Fonte: OGAWA (2019).
+**Figura 1.** Componentes do amostrador passivo Ogawa®. (1) Tampão Final; (2) Tela de aço inoxidável; (3) Pastilha – Filtro pré-revestido; (4) Anel de retenção; (5) Tampão interno da pastilha e (6) Corpo cilíndrico do amostrador. Fonte: OGAWA (2019).
 
 # 2. Montagem do amostrador
 - Colocar o tampão interno da pastilha no fundo do amostrador com auxílio de uma pinça sem ponta e seguir com os demais componentes na seguinte ordem: Anel de retenção --> Tela de aço inoxidável --> Pastilha – Filtro pré-revestido --> Tela de aço inoxidável --> Tampão Final e pressionar para fechá-lo.
@@ -22,13 +23,13 @@ Figura 1: Componentes do amostrador passivo Ogawa®. (1) Tampão Final; (2) Tela
  
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ogawa2.jpg)
 
-Figura 2: Processos de montagem do amostrador passivo de Ogawa®. Fonte: OGAWA (2019).
+**Figura 2.** Processos de montagem do amostrador passivo de Ogawa®. Fonte: OGAWA (2019).
 
 # 3. Exposição do amostrador
 
 # 3.1. Exposição indoor ou personal
 
-- Retirar o amostrador de sua embalagem e posiciona-lo no lugar de coleta, se necessário, como por exemplo na coleta personal, para exposição direta de indivíduos pode ser facilmente medida usando o clipe jacaré para anexar o amostrador de roupas tão perto do rosto quanto possível.
+- Retirar o amostrador de sua embalagem e posiciona-lo no lugar de coleta, se necessário, como por exemplo na coleta personal, para exposição direta de indivíduos pode ser facilmente medida usando o clipe jacaré para anexar o amostrador de roupas tão perto do rosto quanto possível ou utilização de um cordão para pendura-lo no pescoço.
 
 # 3.2. Exposição outdoor
 
