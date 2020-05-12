@@ -24,7 +24,7 @@ Para operação no laboratório NQualiar, normalmente utiliza-se o fluxo em 5 L/
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/minivol2.png)
 
-**Figura 2. **Layout do amostrador MiniVol.
+**Figura 2.** Layout do amostrador MiniVol.
 
 O tempo de coleta normalmente das análises é de 48 horas, e pode ser confirmado se realmente houve a coleta durante esse tempo, inspecionando o “elapsed time totalizer”, o qual marca o número de horas que a bomba funcionou, sendo assim através de uma subtração simples do número antes da coleta com o número posterior a coleta, tem-se o tempo de funcionamento.
 Vale ressaltar que o controle automático para programar que o equipamento desligue após as horas desejadas de coleta está falho, não sendo confiável, logo preferível sempre utilizar a opção manual, selecionando sempre ON e OFF para operação.
