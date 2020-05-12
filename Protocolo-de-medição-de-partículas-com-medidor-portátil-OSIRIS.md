@@ -1,24 +1,24 @@
-1. Componentes do equipamento
+# 1. Componentes do equipamento
 - Maleta para transporte 
 - Caixa protegida para utilização do equipamento em ambientes externos;
 - Cabo de alimentação de 110 V;
 
-2. Procedimento de operação
+# 2. Procedimento de operação
 - Ligar o equipamento em uma fonte de alimentação de 110 V;
 - Configurar o equipamento para a função desejada;
 - Desejável que o equipamento fique a uma altura de 1,5m do chão, e a um raio de 1m de qualquer objeto.
 
-3. Precauções com o equipamento na coleta dos dados.
+# 3. Precauções com o equipamento na coleta dos dados.
  
-3.1. Verificação inicial
+# 3.1. Verificação inicial
 - Verificar se a tampa gradeada tem obstrução
 Sempre limpar e conferir a tampa da entrada de ar (não tem parafusos, somente rosquear), vide figura 1.
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/osiris1.jpg)
  
-Figura 1. Verificação da entrada de ar.
+**Figura 1.** Verificação da entrada de ar.
 
-3.2. Troca do filtro
+# 3.2. Troca do filtro
 - Parar a amostragem: Com o instrumento amostrando, pressione START/STOP, Pressione ↑ (Yes), Pressione EDIT/ENTER;
 - Solte os parafusos manuais do suporte de filtro na unidade base;
 - Substituir filtro e lembrar de reinserir o ORing (anel de borracha preto que prende o filtro), cuidado para não inserir 2 filtros;
@@ -35,7 +35,7 @@ Figura 1. Verificação da entrada de ar.
 - Pressione RESET para voltar ao modo “Ready”;
 - Ligar o aparelho: Pressione START/STOP, Pressione EDIT/ENTER, Pressione ↑ (Yes), Pressione EDIT/ENTER.
 
-3.3. AFERIR A VAZÃO
+# 3.3. AFERIR A VAZÃO
 - Retirar a tampa gradeada de proteção
 - Inserir o fluxômetro
 - Pressione EDIT/ENTER
@@ -44,12 +44,13 @@ Figura 1. Verificação da entrada de ar.
 - Movimentar as setas até que se alcance o valor (0,6) no fluxômetro.
 - Pressione EDIT/ENTER para confirmar a calibração (somente quando chegar em 0,6).
 
-4. Conhecendo o aparelho
+# 4. Conhecendo o aparelho
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/osiris2.jpg)
 
-Figura 2. Imagem frontal do equipamento.
-Conforme apresentado na figura 1, cada componente serve para a seguinte função:
+**Figura 2.** Imagem frontal do equipamento.
+
+Conforme apresentado na figura 2, cada componente serve para a seguinte função:
 
 1- Parafuso de fixação;
 
@@ -65,7 +66,7 @@ Conforme apresentado na figura 1, cada componente serve para a seguinte função
 
 7 – Teclado.
 
-4.1. Funções do teclado.
+# 4.1. Funções do teclado.
 
 ON/RESET: Para ligar – Para sair de editar.
 
@@ -82,7 +83,8 @@ EDIT/ENTER: Para selecionar uma operação ou confirmar uma resposta – Para se
 ↓ Para dizer Não (No) - Para diminuir um valor
 
 
-4.2.Baixar dados
+# 4.2.Baixar dados
+
 - Abrir o Software (AIRQ32), instalado no notebook antigo do professor Neyval que fica no laboratório; 
 - Conectar entrada do cabo USB no computador e a entrada no PC LINK no aparelho;
 -Marcar COM e marcar PC LINK (9600) ;
@@ -104,4 +106,4 @@ Clicar no símbolo Excel, vai abrir uma página, digite o nome do arquivo (EX: T
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/osiris3.jpg)
 
-Figura 3. Imagem ilustrativa do programa AirQ 1.2.30.
+**Figura 3.** Imagem ilustrativa do programa AirQ 1.2.30.
