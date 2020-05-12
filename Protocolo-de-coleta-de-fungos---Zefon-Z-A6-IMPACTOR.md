@@ -22,7 +22,7 @@
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/coletafungos1.jpg)
  
-Figura 1. Montagem do impactador Andersen
+**Figura 1.** Montagem do impactador Andersen
 
 # 3. Cuidados na coleta
 
