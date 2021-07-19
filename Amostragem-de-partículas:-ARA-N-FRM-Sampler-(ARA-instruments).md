@@ -9,17 +9,17 @@ O ARA N-FRM serve para monitoramento do material particulado atmosférico (MP) d
 # 2. Componentes 
 
 - Amostrador N-FRM;
-- PM 10 “inlet” (entrada do MP 10);
-- Ciclone MP2.5
+- PM “inlet” (entrada do MP);
 - Separador inercial MP10;
+- Ciclone MP2.5
 - Suporte de filtro;
 - Tripé;
-- pen drive com manual do equipamento;
 - Abraçadeiras; 
 - Suportes para fixação;
 - Baterias;
 - Carregador de baterias;
 - Fonte alimentadora 110V;
+
 
 # 3. Seleção e montagem do impactador
 
