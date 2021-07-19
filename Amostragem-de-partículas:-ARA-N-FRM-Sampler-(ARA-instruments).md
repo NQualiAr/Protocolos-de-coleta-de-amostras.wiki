@@ -1,6 +1,6 @@
 # 1. Considerações gerais
 
-O ARA N-FRM serve para monitoramento do material particulado atmosférico (MP) de diâmetros menores que 2,5 e 10 micrometros, além de partículas totais em suspensão na atmosfera (PTS). O equipamento realiza a exaustão do ar em um fluxo máximo de 16,7 litros por minuto, na qual o ar contendo o MP é forçado a passar através de filtros ou membranas de 47mm de diâmetro de diversas composições, como PTFE, quartzo, celulose, entre outras, dependendo da finalidade do estudo.
+O ARA N-FRM é um equipamento de amostragem do ar atmosférico para o monitoramento do material particulado (MP) de diâmetros menores que 2,5 e 10 micrometros, além de partículas totais em suspensão na atmosfera (PTS). O equipamento realiza a exaustão do ar com fluxo máximo de 16,7 litros por minuto, na qual o ar contendo o MP é forçado a passar através de filtros ou membranas de 47mm de diâmetro de diversas composições, como PTFE, quartzo, celulose, entre outras, dependendo da finalidade do estudo.
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ara1.jpg)
  
@@ -78,16 +78,17 @@ OBS: O amostrador ARA deverá sempre operar alimentado pela fonte 110V, servindo
 - Conferir a carga da bateria, salientando que é mais confiável a utilização da fonte de alimentação, já que a bateria auxilia em coletas menores que 24h;
 - Certificar-se que o equipamento se encontra calibrado. A calibração do ARA deve ser realizada anualmente!
 
-# 6. Limpeza do equipamento
+# 6. Limpeza e cuidados com o equipamento
 
 - Para limpeza do aparelho, somente um pano úmido com detergente;
 - Os impactadores são desmontados e utiliza-se uma solução de extran 3%;
 - As peças são secas em temperaturas ambientes;
-- Sempre é necessária a limpeza entre campanhas de amostragem.
+- Os O-rings devem ser lubrificados com graxa de silicone antes da montagem;
+- A limpeza e cuidados com o equipamento deve ser realizada entre cada campanha de amostragem, desde que não ultrapasse o limite de 15 dias.
 
 # 7. Carregamento da bateria
 
-- A bateria do aparelho é removida, como demonstrado na figura 7. 
+- A bateria do aparelho é removida como demonstrado na figura 7. 
  
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ara7.jpg)
 
