@@ -8,7 +8,7 @@ O ARA N-FRM serve para monitoramento do material particulado atmosférico (MP) d
 
 # 2. Componentes 
 
-- Equipamento N-FRM;
+- Amostrador N-FRM;
 - PM 10 “inlet” (entrada do MP 10);
 - Ciclone MP2.5
 - Separador inercial MP10;
@@ -106,4 +106,5 @@ O cassete é o aparato localizado logo abaixo do conjunto de impactadores seleci
 
 # 8. Referências
 
-Manual do equipamento, ARA N FRM Sampler (ARA instruments).
+Manual de operação, ARA N FRM Sampler (ARA instruments).
+http://arainstruments.com/wp-content/uploads/ARA-N-FRM-Sampler_Manual-3.pdf
