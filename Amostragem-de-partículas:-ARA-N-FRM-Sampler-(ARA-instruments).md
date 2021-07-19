@@ -31,7 +31,7 @@ A montagem dos impactadores deve levar em consideração o tamanho de partícula
 
 # 3. Preparo dos cassetes
 
-O cassete é o aparato localizado logo abaixo do conjunto de impactadores selecionados, onde o filtro é colocado. Para ser aberto utiliza-se um separador de cassete como auxiliador, conforme figura 3.
+O cassete é o aparato localizado logo abaixo do conjunto de impactadores, onde o filtro é colocado. Para ser aberto utiliza-se um separador de cassete como auxiliador, conforme figura 3.
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ara3.jpg) 
 
