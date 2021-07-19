@@ -1,6 +1,6 @@
 # 1. Considerações gerais
 
-O ARA N-FRM serve para monitoramento do material particulado (MP) de 2,5 e 10 micrometros, em um fluxo máximo de 16,7 litros por minuto, utilizando filtros de 47mm de diâmetro de diversas composições, como PTFE, quartzo, celulose, entre outras, dependendo da finalidade do estudo.
+O ARA N-FRM serve para monitoramento do material particulado atmosférico (MP) de diâmetros menores que 2,5 e 10 micrometros, além de partículas totais em suspensão na atmosfera (PTS). O equipamento realiza a exaustão do ar em um fluxo máximo de 16,7 litros por minuto, na qual o ar contendo o MP é forçado a passar através de filtros ou membranas de 47mm de diâmetro de diversas composições, como PTFE, quartzo, celulose, entre outras, dependendo da finalidade do estudo.
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ara1.jpg)
  
@@ -8,27 +8,30 @@ O ARA N-FRM serve para monitoramento do material particulado (MP) de 2,5 e 10 mi
 
 # 2. Componentes 
 
-- AparelhoN-FRM;
+- Equipamento N-FRM;
 - PM 10 “inlet” (entrada do MP 10);
 - Ciclone MP2.5
+- Separador inercial MP10;
 - Suporte de filtro;
 - Tripé;
 - pen drive com manual do equipamento;
 - Abraçadeiras; 
 - Suportes para fixação;
 - Baterias;
+- Carregador de baterias;
 - Fonte alimentadora 110V;
-- Carregador de baterias.
 
 # 3. Seleção e montagem do impactador
-A montagem dos impactadores de acordo com o desejado na sua amostragem é realizada de forma simples rosqueando as peças ou encaixando-as de acordo com o demonstrado na figura 2.
+
+A montagem dos impactadores deve levar em consideração o tamanho de partículas desejado a serem coletadas. A montagem é realizada de forma simples rosqueando as peças ou encaixando-as de acordo com o demonstrado na figura 2.
  
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ara2.jpg)
 
-**Figura 2.** Configurações do impactador para coleta de MP2.5, MP10 e Partículas totais (TSP), respectivamente.
+**Figura 2.** Configurações do impactador para coleta de MP2.5, MP10 e Partículas totais em suspensão (PTS), respectivamente.
 
 # 3. Preparo dos cassetes
-O cassete é onde o filtro é colocado para ser amostrado no conjunto de impactadores selecionados. Para ser aberto utiliza-se o separador de cassete como auxiliador, figura 3.
+
+O cassete é o aparato localizado logo abaixo do conjunto de impactadores selecionados, onde o filtro é colocado. Para ser aberto utiliza-se um separador de cassete como auxiliador, conforme figura 3.
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ara3.jpg) 
 
@@ -38,14 +41,14 @@ O cassete é onde o filtro é colocado para ser amostrado no conjunto de impacta
 
 - Armar o tripé; 
 - Fixar o suporte com auxílio das abraçadeiras;
-- Abrir o aparelho N-FRM, e afrouxar o parafuso de fixação, vide figura 4.
+- Abrir as travas laterais do equipamento N-FRM, e afrouxar o parafuso de fixação, vide figura 4.
 - Fixar a base do aparelho no suporte anteriormente montado, com auxílio da chave L, que se encontra no suporte da bateria, vide figura 4;
  
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ara4.jpg)
 
 **Figura 4.** Demonstrativo de como fixar a base do aparelho no suporte.
 
-- Inserir a configuração de coleta desejada, pré-montada no item 2, na parte superior do aparelho (MP10 ou MP2.5);
+- Inserir a configuração de coleta desejada, pré-montada no item 2, na parte superior do aparelho (PTS, MP10 ou MP2.5);
 - Inserir o filtro de coleta no suporte de filtro (PTFE, quartzo, celulose, entre outros) dependendo da finalidade do estudo;
 - Ligar a fonte de alimentação em 110V e também no aparelho;
 
@@ -63,7 +66,7 @@ O cassete é onde o filtro é colocado para ser amostrado no conjunto de impacta
 **Figura 6.** Tela LCD do aparelho ARA N-FRM. 
 
 - Selecione o modo ON para liga-lo;
-- Também é possível ajustar o fluxo de ar succionado entre outras funções.
+- Também é possível ajustar o fluxo de ar succionado entre outras funções (ver manual de operação);
 - No visor também é possível observar o fluxo admitido, temperatura e pressão barométrica;
 
 # 5. Cuidados e orientações no uso do equipamento
@@ -72,7 +75,7 @@ O cassete é onde o filtro é colocado para ser amostrado no conjunto de impacta
 - Certificar-se que foi bem lacrado após início da coleta;
 - Caso necessite da utilização da fonte de alimentação, certificar-se de utilizar 110V e que a mesma esteja protegida de chuvas;
 - Conferir a carga da bateria, salientando que é mais confiável a utilização da fonte de alimentação, já que a bateria auxilia em coletas menores que 24h;
-- Certificar-se que o equipamento se encontra calibrado.
+- Certificar-se que o equipamento se encontra calibrado. A calibração do ARA deve ser realizada anualmente!
 
 # 6. Limpeza do equipamento
 
