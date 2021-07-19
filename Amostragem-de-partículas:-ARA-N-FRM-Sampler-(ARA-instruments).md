@@ -51,6 +51,7 @@ O cassete é o aparato localizado logo abaixo do conjunto de impactadores seleci
 - Inserir a configuração de coleta desejada, pré-montada no item 2, na parte superior do aparelho (PTS, MP10 ou MP2.5);
 - Inserir o filtro de coleta no suporte de filtro (PTFE, quartzo, celulose, entre outros) dependendo da finalidade do estudo;
 - Ligar a fonte de alimentação em 110V e também no aparelho;
+OBS: O amostrador ARA deverá sempre operar alimentado pela fonte 110V, servindo as baterias apenas como suporte para casos de problemas como queda de energia e picos. Somente em casos extremos, em locais que não possua alimentação de rede elétrica é que uso apenas das baterias é permitido! Tal procedimento visa assegurar a vida útil das baterias.
 
 # 4. Procedimento de operação
  
