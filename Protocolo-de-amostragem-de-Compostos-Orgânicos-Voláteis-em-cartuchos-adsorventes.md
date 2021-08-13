@@ -2,7 +2,7 @@
 
 A amostragem com cartuchos adsorventes se baseia na difusão molecular dos gases através de uma superfície/membrana e sua adsorção em um meio adsorvente. Tal amostragem pode ser realizada de forma passiva, onde por ação um gradiente de concentração os gases permeiam através de uma membrana (superfície difusiva), atravessando-a até uma superfície adsorvente, conforme Figura 1 e 2. 
 
-![](https://drive.google.com/file/d/12oVI2B6IwD2awg6EpWalWZDntV0Y-MzK/view)
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/adsorventes1.png)
 
 **Figura 1.** Difusão molecular dos gases através de uma superfície e adsorção em superfície com geometria axial.
 
