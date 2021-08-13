@@ -40,6 +40,8 @@ A escolha dos cartuchos adsorventes (Figura 5) também deve ser realizada consid
 - 4.2. Rosquear a membrana difusiva no suporte de amostragem, conforme Figuras 6b e 6c.
 - 4.3. Fixar o conjunto em local seguro e protegido da chuva. Obs: Mesmo pequenas quantidades de água adsorvidas podem interferir nas análises.
 
+**Figura 6.** Passo-a-passo de montagem dos conjuntos de amostragem.
+
 # 5. Tempo de Exposição e Condições Ambiente
 
 O tempo de exposição dos cartuchos em ambientes internos ou externos depende da concentração esperada no ambiente, assim como do limite de detecção do método analítico a ser utilizado na análise das amostras. Entretanto, o tempo não deve ser menor que 8h ou maior que 14 dias. 
