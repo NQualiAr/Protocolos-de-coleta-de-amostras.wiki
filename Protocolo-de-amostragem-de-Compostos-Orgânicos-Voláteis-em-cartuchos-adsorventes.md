@@ -2,14 +2,18 @@
 
 A amostragem com cartuchos adsorventes se baseia na difusão molecular dos gases através de uma superfície/membrana e sua adsorção em um meio adsorvente. Tal amostragem pode ser realizada de forma passiva, onde por ação um gradiente de concentração os gases permeiam através de uma membrana (superfície difusiva), atravessando-a até uma superfície adsorvente, conforme Figura 1 e 2. 
 
-![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/adsorventes1.png)
+![Figura 1](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/adsorventes1.png)
 
 **Figura 1.** Difusão molecular dos gases através de uma superfície e adsorção em superfície com geometria axial.
 
 
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/adsorventes2.png)
+
 **Figura 2.** Difusão molecular dos gases através de uma superfície e adsorção em superfície com geometria radial.
 
 Na amostragem  ativa, técnica realizada com auxílio de bombas/exaustores, um fluxo de ar é induzido diretamente através de um meio adsorvente, sem uma superfície difusiva, conforme mostrado na Figura 3.  
+
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/adsorventes8.jpg)
 
 **Figura 3.** Amostragem ativa de gases com usos de cartuchos adsorventes.
 
@@ -17,7 +21,9 @@ Na amostragem  ativa, técnica realizada com auxílio de bombas/exaustores, um f
 
 Existem diferentes tipos de membranas difusivas no mercado e cada uma apresenta características de fabricação como material de construção e porosidade que devem ser observadas dependendo do tipo de espécie química a ser estudada. Conforme apresentado na Figura 4, o fabricante Radiello apresenta quatro tipos de corpos difusivos que apresentam propriedades específicas para certos tipos de analitos.
 
-**Figura 4.** Membranas ou corpos difusivos identificados por cores.
+![](https://qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/adsorventes3.png)
+
+**Figura 4.** Membranas ou "corpos" difusivos identificados por cores.
 
 No caso dos corpos difusivos da Radiello, as seguintes cores são específicas para os seguintes compostos:
 
@@ -32,6 +38,8 @@ Obs: A correta escolha do corpo difusivo implicará diretamente no sucesso do pr
 
 A escolha dos cartuchos adsorventes (Figura 5) também deve ser realizada considerando sua aplicação. Tipos diferentes de material adsorvente apresentam maior ou menor afinidade com determinados compostos e, por isso, devem ser escolhidos com cuidado. Os fabricantes apresentam em seus catálogos diversos tipos de cartuchos adsorventes e suas respectivas aplicações.
 
+![](https://qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/adsorventes5.jpg)
+
 **Figura 5.** Cartucho adsorvente com carvão ativado específico para amostragem de COVs.
 
 # 4. Montagem do Conjunto de Amostragem
@@ -39,6 +47,8 @@ A escolha dos cartuchos adsorventes (Figura 5) também deve ser realizada consid
 - 4.1. Inserir o cartucho adsorvente (Figura 5) na membrana difusiva apropriada para o composto a ser analisado (Figura 4), conforme apresentado na Figura 6a.
 - 4.2. Rosquear a membrana difusiva no suporte de amostragem, conforme Figuras 6b e 6c.
 - 4.3. Fixar o conjunto em local seguro e protegido da chuva. Obs: Mesmo pequenas quantidades de água adsorvidas podem interferir nas análises.
+
+![](https://qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/adsorventes4.png)
 
 **Figura 6.** Passo-a-passo de montagem dos conjuntos de amostragem.
 
