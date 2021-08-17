@@ -79,7 +79,7 @@ https://drive.google.com/file/d/1xZNMOy39V2JgqfFJC9sW15wQ68SwFuOW/view?usp=shari
 
 3- Amostrador carregado com filtros pré-revestidos e colocadas em saco e frasco marrom --> 60 dias (Método de armazenamento refrigerado).
 
-*OBS: Filtros expostos devem ser guardados em sacolas com vedação e frascos marrons, **em temperatura ambiente**, sem luz solar.
+*OBS: Filtros expostos devem ser guardados em sacolas com vedação e frascos marrons, **em temperatura ambiente**, sem luz solar. Entretanto, as análises químicas devem ser realizadas num período máximo de 21 dias após a exposição.
 
 # 9. Limpeza 
 
