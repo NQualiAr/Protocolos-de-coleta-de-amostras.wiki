@@ -6,7 +6,7 @@ O ARA N-FRM é um equipamento de amostragem do ar atmosférico para o monitorame
  
 **Figura 1.** Ara N-FRM montado pronto para coleta de material particulado.
 
-# 2. Componentes 
+# 2. Componentes Principais do ARA 
 
 - Amostrador N-FRM;
 - PM “inlet” (entrada do MP);
@@ -21,17 +21,17 @@ O ARA N-FRM é um equipamento de amostragem do ar atmosférico para o monitorame
 - Fonte alimentadora 110V;
 
 
-# 3. Seleção e montagem do impactador
+# 3. Seleção e Montagem dos Impactadores
 
-A montagem dos impactadores deve levar em consideração o tamanho de partículas desejado a serem coletadas. A montagem é realizada de forma simples rosqueando as peças ou encaixando-as de acordo com o demonstrado na figura 2.
+Os impactadores são dispositivos com a função de selecionar o tamanho de partícula de interesse a ser coletada nos filtros (ex: MP10, MP2,5). Portanto, a montagem dos impactadores deve levar em consideração o tamanho de partículas desejado a ser coletada. A montagem é realizada de forma simples rosqueando as peças ou encaixando-as de acordo com o demonstrado na figura 2.
  
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ara2.jpg)
 
 **Figura 2.** Configurações do impactador para coleta de MP2.5, MP10 e Partículas totais em suspensão (PTS), respectivamente.
 
-# 3. Preparo dos cassetes
+# 3. Preparo dos Filtros e Cassetes
 
-O cassete é o aparato localizado logo abaixo do conjunto de impactadores, onde o filtro é colocado. Para ser aberto utiliza-se um separador de cassete como auxiliador, conforme figura 3.
+O filtro deve ser ter um preparo prévio a qualquer campanha de amostragem. O tipo e composição química dos filtros devem levar em consideração os objetivos do projeto. Para a escolha dos filtros de acordo com o objetivo analítico, vejam o trabalho de [Galvão et al. (2018)](https://www.sciencedirect.com/science/article/pii/S0045653518302340). O filtro deve ser inserido no cassete, que é o aparato localizado logo abaixo do conjunto de impactadores, onde o filtro é instalado. Para ser aberto utiliza-se um separador de cassete como auxiliador, conforme figura 3.
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ara3.jpg) 
 
